@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>合格证认证</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body {
+            height: 100%;
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+            background-color: #f6f6f6;
+            color: #333333;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* 模拟移动端最大宽度，PC端查看时居中显示 */
+        .container {
+            width: 100%;
+            max-width: 480px;
+            min-height: 100vh;
+            margin: 0 auto;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+        }
+        /* 顶部橙红色标题横幅 */
+        .header {
+            background-color: #e64300;
+            color: #ffffff;
+            height: 54px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            flex-shrink: 0;
+        }
+        /* 主体内容区 */
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            background-color: #fafafa;
+        }
+        /* 证件照区域（纯白背景） */
+        .photo-section {
+            background-color: #ffffff;
+            padding: 28px 0 32px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .photo-section img {
+            width: 112px;
+            height: 146px;
+            object-fit: cover;
+            display: block;
+            background-color: #f5f5f5;
+        }
+        /* 信息列表区域 */
+        .info-list {
+            width: 100%;
+            background-color: #fafafa;
+        }
+        .info-item {
+            display: flex;
+            align-items: center;
+            min-height: 54px;
+            padding: 12px 16px;
+            border-bottom: 1px solid #eeeeee;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        .info-label {
+            width: 108px;
+            color: #666666;
+            flex-shrink: 0;
+        }
+        .info-value {
+            flex: 1;
+            color: #555555;
+            word-break: break-all;
+        }
+        /* 底部固定栏 */
+        .footer {
+            background-color: #f6f6f6;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #111111;
+            font-size: 17px;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            border-top: 1px solid #eeeeee;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部橙红色横幅 -->
+        <header class="header">
+            注册会计师全国统一考试合格证信息
+        </header>
+
+        <main class="main-content">
+            <!-- 证件照 -->
+            <div class="photo-section">
+                <!-- 请将同目录下的 photo.jpg 替换为实际的证件照文件 -->
+                <img src="photo.jpg" alt="证件照">
+            </div>
+
+            <!-- 信息表格 -->
+            <div class="info-list">
+                <div class="info-item">
+                    <div class="info-label">合格证类型</div>
+                    <div class="info-value">全科合格证</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">姓名</div>
+                    <div class="info-value">吴昊飞</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">证颁发时间</div>
+                    <div class="info-value">2026年11月20日</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">身份证号</div>
+                    <div class="info-value">342425199003170516</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">合格证号码</div>
+                    <div class="info-value">QY264401469</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- 底部版权 -->
+        <footer class="footer">
+            财政部注册会计师考试委员会
+        </footer>
+    </div>
+</body>
+</html>
